@@ -1,8 +1,8 @@
-camx-shikra (1.0.60-3~) UNRELEASED; urgency=medium
+camx-shikra (1.0.66+resolute-1) UNRELEASED; urgency=medium
 
-  * WIP — update changelog before next release
+  * New upstream release (261127)
 
- -- Qualcomm Camera Team <camx.deb.maintainers@qti.qualcomm.com>  Mon, 23 Nov 2026 16:30:05 +0000
+ -- Qualcomm Camera Team <camx.deb.maintainers@qti.qualcomm.com>  Tue, 01 DEC 2026 22:19:05 +0000
 
 camx-shikra (1.0.60-2) resolute; urgency=medium
 
